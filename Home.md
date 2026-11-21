@@ -4,133 +4,133 @@ Here you will find information about the Firmware file layout for the switch 2 v
 
 The following is a list of the IDs of firmware modules. As well as if they contain `exefs` and/or `romfs` directories, and some information about what it is, or could be
 
-0400000000000006 - `exefs` - unknown
+0400000000000006 - `exefs` - `usb.gen2`
 
-0400000000000008 - `exefs` - unknown
+0400000000000008 - `exefs` - `boot2.ProdBoot`
 
-0400000000000009 - `exefs` - unknown
+0400000000000009 - `exefs` - `settings`
 
-040000000000000a - `exefs` - unknown
+040000000000000a - `exefs` - `Bus`
 
-040000000000000b - `exefs` - unknown
+040000000000000b - `exefs` - `bluetooth.gen2`
 
-040000000000000c - `exefs` - unknown
+040000000000000c - `exefs` - `bcat`
 
-040000000000000e - `exefs` - unknown
+040000000000000e - `exefs` - `friends`
 
-040000000000000f - `exefs` - unknown
+040000000000000f - `exefs` - `nifm`
 
-0400000000000010 - `exefs` - unknown
+0400000000000010 - `exefs` - `ptm.prod`
 
-0400000000000012 - `exefs` - unknown
+0400000000000012 - `exefs` - `bsdsocket`
 
-0400000000000013 - `exefs` - unknown
+0400000000000013 - `exefs` - `hid`
 
-0400000000000014 - `exefs` - unknown
+0400000000000014 - `exefs` - `audio`
 
-0400000000000015 - `exefs` - unknown
+0400000000000015 - `exefs` - `LogManager.Prod`
 
-0400000000000016 - `exefs` - unknown
+0400000000000016 - `exefs` - `wlan.autogen`
 
-0400000000000018 - `exefs` - unknown
+0400000000000018 - `exefs` - `ldn`
 
-0400000000000019 - `exefs` - unknown
+0400000000000019 - `exefs` - `nvservices`
 
-040000000000001a - `exefs` - unknown
+040000000000001a - `exefs` - `pcv`
 
-040000000000001b - `exefs` - unknown
+040000000000001b - `exefs` - `capmtp`
 
-040000000000001d - `exefs` - unknown
+040000000000001d - `exefs` - `pcie`
 
-040000000000001e - `exefs` - unknown
+040000000000001e - `exefs` - `account`
 
-040000000000001f - `exefs` - unknown
+040000000000001f - `exefs` - `ns`
 
-0400000000000020 - `exefs` and `romfs` - "ST21NFCD"
+0400000000000020 - `exefs` and `romfs` - `nfc` Likely amiibo related data
 
-0400000000000021 - `exefs` - unknown
+0400000000000021 - `exefs` - `psc`
 
-0400000000000022 - `exefs` - unknown
+0400000000000022 - `exefs` - `capsrv`
 
-0400000000000023 - `exefs` - unknown
+0400000000000023 - `exefs` - `am`
 
-0400000000000024 - `exefs` - unknown
+0400000000000024 - `exefs` - `ssl`
 
-0400000000000025 - `exefs` - unknown
+0400000000000025 - `exefs` - `nim`
 
-040000000000002b - `exefs` - unknown
+040000000000002b - `exefs` - `erpt`
 
-040000000000002e - `exefs` - unknown
+040000000000002e - `exefs` - `pctl`
 
-040000000000002f - `exefs` - unknown
+040000000000002f - `exefs` - `npns`
 
-0400000000000030 - `exefs` - unknown
+0400000000000030 - `exefs` - `eupld`
 
-0400000000000031 - `exefs` - unknown
+0400000000000031 - `exefs` - `glue`
 
-0400000000000032 - `exefs` - unknown
+0400000000000032 - `exefs` - `eclct`
 
-0400000000000033 - `exefs` - unknown
+0400000000000033 - `exefs` - `es`
 
-0400000000000034 - `exefs` - unknown
+0400000000000034 - `exefs` - `fatal`
 
-0400000000000035 - `exefs` - unknown
+0400000000000035 - `exefs` - `grc`
 
-0400000000000036 - `exefs` - unknown
+0400000000000036 - `exefs` - `creport`
 
-0400000000000037 - `exefs` - unknown
+0400000000000037 - `exefs` - `ro`
 
-0400000000000039 - `exefs` - unknown
+0400000000000039 - `exefs` - `sdb`
 
-040000000000003a - `exefs` - unknown
+040000000000003a - `exefs` - `migration`
 
-040000000000003c - `exefs` - unknown
+040000000000003c - `exefs` - `jpegdec`
 
-040000000000003e - `exefs` - unknown
+040000000000003e - `exefs` - `olsc`
 
-0400000000000042 - `exefs` - unknown
+0400000000000042 - `exefs` - `pgl`
 
-0400000000000045 - `exefs` - unknown
+0400000000000045 - `exefs` - `omm`
 
-0400000000000046 - `exefs` - unknown
+0400000000000046 - `exefs` - `eth`
 
-0400000000000047 - `exefs` - unknown
+0400000000000047 - `exefs` - `imf`
 
-040000000000004a - `exefs` - unknown
+040000000000004a - `exefs` - `chat`
 
-040000000000004d - `exefs` - unknown
+040000000000004d - `exefs` - `lrp`
 
-040000000000004f - `exefs` - unknown
+040000000000004f - `exefs` - `nvkernel`
 
-0400000000000050 - `exefs` - unknown
+0400000000000050 - `exefs` - `ngc`
 
-0400000000000052 - `exefs` - unknown
+0400000000000052 - `exefs` - `cmptldr`
 
-0400000000000062 - `exefs` - unknown
+0400000000000062 - `exefs` - `gc`
 
-0400000000000063 - `exefs` - unknown
+0400000000000063 - `exefs` - `vi2.autogen`
 
-0400000000000065 - `exefs` - unknown
+0400000000000065 - `exefs` - `host1x`
 
-0400000000000070 - `exefs` - unknown
+0400000000000070 - `exefs` - `camera.autogen`
 
-0400000000000071 - `exefs` - unknown
+0400000000000071 - `exefs` - `capsrv2`
 
-0400000000000072 - `exefs` - unknown
+0400000000000072 - `exefs` - `adraw`
 
-0400000000000080 - `exefs` - unknown
+0400000000000080 - `exefs` - `gsvm`
 
-0400000000000081 - `exefs` - unknown
+0400000000000081 - `exefs` - `gsv1`
 
-0400000000000083 - `exefs` - unknown
+0400000000000083 - `exefs` - `gsv3`
 
-0400000000000084 - `exefs` - unknown
+0400000000000084 - `exefs` - `gsv4`
 
-0400000000000088 - `exefs` - unknown
+0400000000000088 - `exefs` - `speech`
 
-0400000000000089 - `exefs` - unknown
+0400000000000089 - `exefs` - `sdcard`
 
-040000000000008d - `exefs` - unknown
+040000000000008d - `exefs` - `tsec.autogen`
 
 0400000000000800 - `romfs` - SSL Certificate information
 
@@ -179,7 +179,7 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 0400000000000836 - `romfs` - some `EEPROM` files, `BT` & `Wifi` 'ram code' notable `for_QA_tool` wifi ram code
 
-0400000000000837 - `exefs` - compat files
+0400000000000837 - `exefs` - `CompatibilityPa`
 
 040000000000083a - `romfs` - `nintendo_udsg-r_std_004.bfttf`
 
@@ -199,7 +199,7 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 0400000000000842 - `romfs` - `nintendo_ext_004.bfttf`
 
-0400000000000843 - `exefs` - compat files
+0400000000000843 - `exefs` - `CompatibilityPa`
 
 0400000000000844 - `romfs` - face detection & selfie segmentation `.engine` files
 
@@ -235,15 +235,15 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 040000000000085c - `romfs` - `GameCardConfigurationData.bin`
 
-040000000000085d - `exefs`
+040000000000085d - `exefs` - `BrowserCoreDll`
 
 0400000000000860 - `romfs` - `NintendoSwitch2CameraFirmware.bin`
 
 0400000000000866 - `romfs` - Variable table for supported hardware features such as screen resolution and vr support
 
-0400000000001000 - `exefs` & `romfs`- `SystemApplet`
+0400000000001000 - `exefs` & `romfs`- `SystemApplet` Home Menu
 
-0400000000001001 - `exefs` & `romfs` - `PinApplet`
+0400000000001001 - `exefs` & `romfs` - `PinApplet` Enter Pin
 
 0400000000001003 - `exefs` & `romfs` - `ControllerApplet` Controller Applet
 
@@ -256,7 +256,7 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 0400000000001009 - `exefs` & `romfs` - `MiiEditApplet` 
 > contains the three Mii Maker themes at `/romfs/Sound/Resource/Stream/` enjoy jamming to them
 
-040000000000100c - `exefs` & `romfs` - `OverlayApplet`
+040000000000100c - `exefs` & `romfs` - `OverlayApplet` Likely for overlay when holding *home* button
 
 040000000000100d - `exefs` & `romfs` - `AlbumApplet` Album
 
@@ -268,10 +268,10 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 0400000000001041 - `exefs` & `romfs` - `NxSwkbdApplet` 
 
-0400000000001042 - `exefs` & `romfs` - `systemweb.bfsar` in `/romfs/sound/`
+0400000000001042 - `exefs` & `romfs` - `NxSwkbd` `/romfs/sound/systemweb.bfsar/`
 > build info dates this `2026-08-21 11:00`
 
-0400000000001042 - `exefs` & `romfs` - `openweb.bfsar` in `/romfs/sound/`
+0400000000001043 - `exefs` & `romfs` - `LibAppletWeb` `/romfs/sound/openweb.bfsar/`
 > build info dates this `2026-08-21 10:55`
 
 0400000000001045 - `exefs` & `romfs` - `NewsApplet`
@@ -285,4 +285,4 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 0400000000001054 - `exefs` & `romfs` - `VgcApplet` Virtual Game Card Applet
 
-040000000000b240 - `exefs`
+040000000000b240 - `exefs` - `htc.stub`
