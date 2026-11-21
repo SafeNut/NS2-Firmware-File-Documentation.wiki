@@ -137,8 +137,7 @@ The following is a list of the IDs of firmware modules. As well as if they conta
 0400000000000802 - `romfs` - SRGB .dat files
 
 0400000000000803 - `romfs` - Browser Applet
-
-buildinfo.dat dating this build at `2026-08-21 11:00` 
+> buildinfo.dat dating this build at `2026-08-21 11:00` 
 
 0400000000000804 - `romfs` - Legal + Health and Safety
 
@@ -153,7 +152,6 @@ buildinfo.dat dating this build at `2026-08-21 11:00`
 0400000000000814 - `romfs` - `nintendo_udsg-r_ext_zh-cn_003.bfttf` & `nintendo_udsg-r_org_zh-cn_003.bfttf` - unknown
 
 0400000000000818 - `romfs` - Variable table file called "file"
-
 > Some interesting variables here like "redirected_rom_storage_id_for_debug" and "debug_console_mode" perhaps with FS you could do some fun stuff
 
 040000000000081d - `romfs` - Error message templates. leftover message `A system error has occurred.
@@ -209,6 +207,82 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 0400000000000847 - `romfs` - `MiiBody.dat` & shader files
 
+0400000000000848 - `romfs` - contains `ApplicationCompatibilityInfo.json
+> 997 entries for switch 1 games and compatibility features to be enabled. YouTube is in the list despite being blacklisted
 
+0400000000000849 - `romfs` - more SRGB .dat files
 
-to be cont.
+040000000000084a - `romfs` - `data-hikari` `data-takeru`
+
+040000000000084b - `romfs` - `data-ashley` `data-james`
+
+040000000000084c - `romfs` - `data-louis` `data-roxane`
+
+040000000000084d - `romfs` - `data-lena` `data-tim`
+
+0400000000000853 - `romfs` - `data-bridget` `data-hugh` `/data-common/dict-bre/`
+
+0400000000000855 - `romfs` - `data-francisco` `data-violeta` `/data-common/dict-spa/`
+
+0400000000000858 - `romfs` - unknown format, 97 compressed files and a `version.dat` containing the letter `F`
+
+0400000000000859 - `romfs` - eShop URL and key **DO NOT SHARE THIS WITH ANYONE**
+
+040000000000085a - `romfs` - `ProductLogo.bin` & `ProductLogoMeta.bin` - unknown use
+
+040000000000085b - `romfs` - TTS Over written words 
+> this contains entries in some languages `such as "ja"` for a few systems not present on the switch or switch 2 such as the Wii, Wii U, and 3DS. it is possible this means those systems are planned to be added to NSO but it can also mean nothing, I plan to create another page going more in depth on this
+
+040000000000085c - `romfs` - `GameCardConfigurationData.bin`
+
+040000000000085d - `exefs`
+
+0400000000000860 - `romfs` - `NintendoSwitch2CameraFirmware.bin`
+
+0400000000000866 - `romfs` - Variable table for supported hardware features such as screen resolution and vr support
+
+0400000000001000 - `exefs` & `romfs`- `SystemApplet`
+
+0400000000001001 - `exefs` & `romfs` - `PinApplet`
+
+0400000000001003 - `exefs` & `romfs` - `ControllerApplet` Controller Applet
+
+0400000000001005 - `exefs` & `romfs` - `ViewerApplet`
+
+0400000000001007 - `exefs` & `romfs` - `AccountApplet` 
+
+0400000000001008 - `exefs` & `romfs` - `TextEditor`
+
+0400000000001009 - `exefs` & `romfs` - `MiiEditApplet` 
+> contains the three Mii Maker themes at `/romfs/Sound/Resource/Stream/` enjoy jamming to them
+
+040000000000100c - `exefs` & `romfs` - `OverlayApplet`
+
+040000000000100d - `exefs` & `romfs` - `AlbumApplet` Album
+
+040000000000100e - `exefs` & `romfs` - `SettingApplet` Settings
+
+0400000000001013 - `exefs` & `romfs` - `MyPageApplet` Likely User
+
+0400000000001015 - `exefs` & `romfs` - `MaintenenceApplet` 
+
+0400000000001041 - `exefs` & `romfs` - `NxSwkbdApplet` 
+
+0400000000001042 - `exefs` & `romfs` - `systemweb.bfsar` in `/romfs/sound/`
+> build info dates this `2026-08-21 11:00`
+
+0400000000001042 - `exefs` & `romfs` - `openweb.bfsar` in `/romfs/sound/`
+> build info dates this `2026-08-21 10:55`
+
+0400000000001045 - `exefs` & `romfs` - `NewsApplet`
+
+0400000000001048 - `exefs` & `romfs` - `SplayApplet` (gameshare?)
+
+040000000000104b - `exefs` & `romfs` - `offlineweb.bfsar` in `/romfs/sound/`
+> build info dates this `2026-08-21 10:51`
+
+040000000000104d - `exefs` & `romfs` - `HdrApplet` HDR Configuration
+
+0400000000001054 - `exefs` & `romfs` - `VgcApplet` Virtual Game Card Applet
+
+040000000000b240 - `exefs`
