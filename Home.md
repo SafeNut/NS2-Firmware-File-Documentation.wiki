@@ -182,6 +182,7 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 0400000000000836 - `romfs` - some `EEPROM` files, `BT` & `Wifi` 'ram code' notable `for_QA_tool` wifi ram code
 
 0400000000000837 - `exefs` - compat files
+
 040000000000083a - `romfs` - `nintendo_udsg-r_std_004.bfttf`
 
 040000000000083b - `romfs` - `nintendo_udsg-db_std_004.bfttf`
