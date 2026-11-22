@@ -2,6 +2,8 @@ Welcome to the NS2-Firmware-File-Documentation wiki!
 
 Here you will find information about the Firmware file layout for the switch 2 version 23.0.1
 
+See also:[Switchbrew docs](https://switchbrew.org/wiki/Switch_2:_Title_list). this currently contains some additional information not listed here, I have added the title ids for exefs here
+
 The following is a list of the IDs of firmware modules. As well as if they contain `exefs` and/or `romfs` directories, and some information about what it is, or could be
 
 0400000000000006 - `exefs` - `usb.gen2`
@@ -165,7 +167,7 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 0400000000000826 - `romfs` - version file - unknown use
 
-0400000000000827 - `romfs` - contains file named `ApplicationId` containing `0x01003a400c3da000` AppId for YouTube (possible blocklist of apps that have been installed?)
+0400000000000827 - `romfs` - contains file named `ApplicationId` mine containins `0x01003a400c3da000` the AppId for YouTube (possible blocklist of apps that have been installed?)
 
 0400000000000828 - `romfs` - blacklist.json with AppId's of apps that will not open, marked as either `Prohibited`, `ApplicationUpdateRequired`, or `SystemUpdateRequired`
 
@@ -212,17 +214,22 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 0400000000000849 - `romfs` - more SRGB .dat files
 
-040000000000084a - `romfs` - `data-hikari` `data-takeru`
+***
+# TTS Voice data
 
-040000000000084b - `romfs` - `data-ashley` `data-james`
+040000000000084a - `romfs` - `data-hikari` `data-takeru` Japanese
 
-040000000000084c - `romfs` - `data-louis` `data-roxane`
+040000000000084b - `romfs` - `data-ashley` `data-james` English US
 
-040000000000084d - `romfs` - `data-lena` `data-tim`
+040000000000084c - `romfs` - `data-louis` `data-roxane` fr-FR 
 
-0400000000000853 - `romfs` - `data-bridget` `data-hugh` `/data-common/dict-bre/`
+040000000000084d - `romfs` - `data-lena` `data-tim` pt-BR
 
-0400000000000855 - `romfs` - `data-francisco` `data-violeta` `/data-common/dict-spa/`
+0400000000000853 - `romfs` - `data-bridget` `data-hugh` `/data-common/dict-bre/` en-GB
+
+0400000000000855 - `romfs` - `data-francisco` `data-violeta` `/data-common/dict-spa/` es-MX Spanish
+
+***
 
 0400000000000858 - `romfs` - unknown format, 97 compressed files and a `version.dat` containing the letter `F`
 
