@@ -238,7 +238,9 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 040000000000085a - `romfs` - `ProductLogo.bin` & `ProductLogoMeta.bin` - unknown use
 
 040000000000085b - `romfs` - TTS Over written words 
-> this contains entries in some languages `such as "ja"` for a few systems not present on the switch or switch 2 such as the Wii, Wii U, and 3DS. it is possible this means those systems are planned to be added to NSO but it can also mean nothing, I plan to create another page going more in depth on this
+> this contains entries in some languages `such as "ja"` for a few systems not present on the switch or switch 2 such as the Wii, Wii U, and 3DS. it is possible this means those systems are planned to be added to NSO but it can also mean nothing
+
+> [Dedicated TTS Page](https://github.com/SafeNut/NS2-Firmware-File-Documentation/wiki/040000000000085b-overridden-pronunciations-for-TTS)
 
 040000000000085c - `romfs` - `GameCardConfigurationData.bin`
 
