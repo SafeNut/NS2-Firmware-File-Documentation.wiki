@@ -1,5 +1,5 @@
 ## Blacklisted Titles on the Switch 2
-compare title ids to [Switchbrew Title list: Games](https://switchbrew.org/wiki/Title_list/Games)
+compare title ids to [Switchbrew Title list: NX Games](https://switchbrew.org/wiki/Title_list/Games) and [Switchbrew Title list: Ounce Games](https://switchbrew.org/wiki/Switch_2:_Title_list/Games)
 
 todo: list game names next to title id
 
