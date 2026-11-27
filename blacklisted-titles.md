@@ -1,5 +1,6 @@
 ## Blacklisted Titles on the Switch 2
 compare title ids to [Switchbrew Title list: Games](https://switchbrew.org/wiki/Title_list/Games)
+
 todo: list game names next to title id
 
 # "application_id": "0x01005270232f2000"
