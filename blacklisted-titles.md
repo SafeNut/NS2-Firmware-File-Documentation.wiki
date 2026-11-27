@@ -3,8 +3,6 @@ compare title ids to [Switchbrew Title list: NX Games](https://switchbrew.org/wi
 
 Some titles were not in those lists and were checked using https://ec.nintendo.com/apps/[appid]/[lang], for example https://ec.nintendo.com/apps/01001cb0106f8000/HK redirects to Pikmin 3 Deluxe's Chinese page
 
-todo: list game names next to title id
-
 # OCTOPATH TRAVELER 0 "application_id": "0x01005270232f2000"
 
 "type": "SystemUpdateRequired"
