@@ -139,7 +139,7 @@ todo: list game names next to title id
 
 
 
-# "application_id": "0x01001cb0106f8000"
+# Pikmin 3 Deluxe Hk "application_id": "0x01001cb0106f8000"
 
 "type": "ApplicationUpdateRequired"
 
@@ -147,12 +147,12 @@ todo: list game names next to title id
 
 
 
-# "application_id": "0x0100a66003384000"
+# Hulu En "application_id": "0x0100a66003384000"
 
 "type": "Prohibited"
 
 
-# Hulu "application_id": "0x0100c8e0113f0000"
+# Hulu Jp "application_id": "0x0100c8e0113f0000"
 
 "type": "Prohibited"
 
@@ -190,7 +190,7 @@ todo: list game names next to title id
 
 
 
-# "application_id": "0x0400dc401fce6000"
+# BRAVELY DEFAULT FLYING FAIRY HD Remaster Hk "application_id": "0x0400dc401fce6000"
 
 "type": "ApplicationUpdateRequired"
 
@@ -358,7 +358,7 @@ todo: list game names next to title id
 
 
 
-# "application_id": "0x0400959022ca2000"
+# Dragon Quest VII Reimagined Hk "application_id": "0x0400959022ca2000"
 
 "type": "ApplicationUpdateRequired"
 
@@ -374,7 +374,7 @@ todo: list game names next to title id
 
 
 
-# "application_id": "0x0400f4e022f4c000"
+# RAIDOU Remastered: The Mystery of the Soulless Army HK "application_id": "0x0400f4e022f4c000"
 
 "type": "ApplicationUpdateRequired"
 
