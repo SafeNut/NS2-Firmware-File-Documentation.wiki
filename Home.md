@@ -169,7 +169,7 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 0400000000000827 - `romfs` - contains file named `ApplicationId` mine containins `0x01003a400c3da000` the AppId for YouTube (possible blocklist of apps that have been installed?)
 
-0400000000000828 - `romfs` - blacklist.json with AppId's of apps that will not open, marked as either `Prohibited`, `ApplicationUpdateRequired`, or `SystemUpdateRequired`
+[0400000000000828](https://github.com/SafeNut/NS2-Firmware-File-Documentation/wiki/blacklisted-titles) - `romfs` - blacklist.json with AppId's of apps that will not open, marked as either `Prohibited`, `ApplicationUpdateRequired`, or `SystemUpdateRequired`
 
 0400000000000832 - `romfs` - DP2HDMI firmware & `Muelle.dfu` dfu seems to be a recovery mode of sorts
 
@@ -237,10 +237,8 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 040000000000085a - `romfs` - `ProductLogo.bin` & `ProductLogoMeta.bin` - unknown use
 
-040000000000085b - `romfs` - TTS Over written words 
+[040000000000085b](https://github.com/SafeNut/NS2-Firmware-File-Documentation/wiki/040000000000085b-overridden-pronunciations-for-TTS) - `romfs` - TTS Over written words 
 > this contains entries in some languages `such as "ja"` for a few systems not present on the switch or switch 2 such as the Wii, Wii U, and 3DS. it is possible this means those systems are planned to be added to NSO but it can also mean nothing
-
-> [Dedicated TTS Page](https://github.com/SafeNut/NS2-Firmware-File-Documentation/wiki/040000000000085b-overridden-pronunciations-for-TTS)
 
 040000000000085c - `romfs` - `GameCardConfigurationData.bin`
 
