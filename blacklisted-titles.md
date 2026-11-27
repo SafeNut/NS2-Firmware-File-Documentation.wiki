@@ -1,6 +1,8 @@
 ## Blacklisted Titles on the Switch 2
 compare title ids to [Switchbrew Title list: NX Games](https://switchbrew.org/wiki/Title_list/Games) and [Switchbrew Title list: Ounce Games](https://switchbrew.org/wiki/Switch_2:_Title_list/Games) or [blawar's titledb for a more comprehensive but less readable list](https://github.com/blawar/titledb/)
 
+Some titles were not in those lists and were checked using https://ec.nintendo.com/apps/[appid]/[lang], for example https://ec.nintendo.com/apps/01001cb0106f8000/HK redirects to Pikmin 3 Deluxe's Chinese page
+
 todo: list game names next to title id
 
 # OCTOPATH TRAVELER 0 "application_id": "0x01005270232f2000"
