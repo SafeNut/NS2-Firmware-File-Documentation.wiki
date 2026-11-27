@@ -11,7 +11,7 @@ todo: list game names next to title id
 
 
 
-# 옥토패스 트래블러 0 (OCTOPATH TRAVELER 0) "application_id": "0x01001300232f4000"
+# OCTOPATH TRAVELER 0 Ko/Zh "application_id": "0x01001300232f4000"
 
 "type": "SystemUpdateRequired"
 
