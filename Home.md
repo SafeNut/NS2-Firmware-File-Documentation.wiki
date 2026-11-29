@@ -269,6 +269,9 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 040000000000100e - `exefs` & `romfs` - `SettingApplet` Settings
 
+040000000000100f - `exefs` & `romfs` - `offlineweb.bfsar` in `/romfs/sound/`
+> build info dates this `2026-08-21 10:46`
+
 0400000000001013 - `exefs` & `romfs` - `MyPageApplet` Likely User
 
 0400000000001015 - `exefs` & `romfs` - `MaintenenceApplet` 
