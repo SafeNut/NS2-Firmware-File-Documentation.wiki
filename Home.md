@@ -161,7 +161,7 @@ Please inform a staff member.` - Maybe this shows up in debug mode?
 
 040000000000081e - `romfs` - Contains the controller icons that appear in the bottom left of the home menu and in applets
 
-0400000000000822 - `romfs` - Paired Controller & touchscreen information
+0400000000000822 - `romfs` - Controller & touchscreen drivers & information
 
 0400000000000823 - `romfs` - unknown format, 97 compressed files and a `version.dat` containing the letter `F`
 
